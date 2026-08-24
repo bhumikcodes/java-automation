@@ -13,6 +13,7 @@ public class FirstTest {
 			Page page = browser.newPage();
 			page.navigate("https://www.flipkart.com/");
 			System.out.println(page.title());
+			System.out.println("Done");
 			browser.close();
 		}
 	}
